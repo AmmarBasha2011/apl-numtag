@@ -1,0 +1,20 @@
+{
+  "name": "numtag",
+  "package": "numtag",
+  "version": "1.0.0",
+  "title": "مكتبة numtag — مكتبة numtag للغة APL للغة APL",
+  "description": "مكتبة numtag للغة APL. كلمات عربية للغة APL تلف حزمة numtag.",
+  "entry": "numtag_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "numtag"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "numtag"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-numtag"
+}
