@@ -3,7 +3,7 @@
  "package": "numtag",
  "version": "1.0.0",
  "title": "مكتبة numtag للغة APL",
- "description": "مكتبة numtag للغة APL. كلمات عربية للغة APL تلف حزمة numtag.",
+ "description": "استخراج كل الأرقام من النص بأسماء عربية: القيم والأنواع ومواضعها.",
  "entry": "numtag_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
